@@ -1,0 +1,26 @@
+# generated,2026-12-09T12:51:08
+# channel,Ch1 — ADS8681 (external)
+# sample_rate_hz,2000.000
+# samples,2048
+# window,Blackman-Harris
+# port,synthetic
+# calibrated,False
+
+section,measurement,value,unit,note
+Static accuracy,(not run),,,"No calibration for this channel. Run Calibrate to measure gain, offset and nonlinearity."
+Dynamic performance,Fundamental,6.0032,Hz,
+Dynamic performance,Amplitude,2.8690,Vpp,
+Dynamic performance,Input level,28.02,% FS,"Percentage of the full 10.24 Vpp span (±5.12 V (10.24 Vpp)). Dynamic figures are only comparable between captures at a similar level, and are conventionally quoted near full scale."
+Dynamic performance,SNR,22.58,dB,Datasheet typical for this part is 92 dB.
+Dynamic performance,SINAD,-0.5894,dB,
+Dynamic performance,THD,106.76,%,
+Dynamic performance,THD,0.5685,dB,
+Dynamic performance,SFDR,4.9659,dB,
+Dynamic performance,ENOB,-0.3903,bits,Datasheet typical for this part is 15.4 bits.
+Dynamic performance,Harmonics located,8,,
+Dynamic performance,Window leakage floor,40.24,dB,"40.8 dB above the measured SINAD, so the window is not limiting the result."
+Dynamic performance,Noise floor (per bin),-53.81,dB,
+Dynamic performance,Crest factor,2.4205,,1.41 for an undistorted sine.
+Noise,(not run),,,"Skipped: this test needs a quiet input (shorted, or a steady DC level). With a signal applied it would measure the signal. Measured spread was 630.27 mV RMS."
+Linearity (sine histogram),(not run),,,"Needs at least 8,192 samples for a usable histogram (this capture has 2,048). Increase the window size."
+Sample clock,Rate reported by board,"2,000.0",Sa/s,
