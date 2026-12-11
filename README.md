@@ -1,4 +1,4 @@
-# ESP32-S3 Live FFT Spectrum Analyzer
+# Msirp - Spectrum Analyzer 
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Qt](https://img.shields.io/badge/UI-PyQt6%20%2F%20pyqtgraph-41cd52)
